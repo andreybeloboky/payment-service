@@ -2,7 +2,7 @@ name: build-and-deploy
 
 on:
   push:
-    branches:  ["main", "epic/abjack-20"]
+    branches: [ "main", "epic/abjack-20" ]
 
 jobs:
   build-and-deploy:
@@ -26,7 +26,7 @@ jobs:
           cache: maven
 
       - name: Run Tests with Coverage
-        run:  mvn -B -DskipTests=false clean verify
+        run: mvn -B -DskipTests=false clean verify
 
       - name: Debug Jacoco XML
         run: ls -l target/site
