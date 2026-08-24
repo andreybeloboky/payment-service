@@ -1,4 +1,4 @@
-package beloboki;
+package beloboki.service;
 
 import com.beloboki.client.RandomNumberClient;
 import com.beloboki.config.CurrentUser;
