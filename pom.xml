@@ -43,7 +43,11 @@
 		<surefire-plugin.version>3.5.2</surefire-plugin.version>
 		<failsafe-plugin.version>3.5.2</failsafe-plugin.version>
 		<byte-buddy.version>1.15.11</byte-buddy.version>
+		<sonar.organization>andreibeloboki</sonar.organization>
+		<sonar.projectKey>andreybeloboky_payment-service</sonar.projectKey>
+		<sonar.host.url>https://sonarcloud.io</sonar.host.url>
 	</properties>
+
 
 	<dependencies>
 		<dependency>
