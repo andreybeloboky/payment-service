@@ -5,6 +5,8 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import org.springframework.web.reactive.function.client.WebClient;
 
+import static java.util.concurrent.ThreadLocalRandom.current;
+
 @Component
 @Slf4j
 public class RandomNumberClient {
@@ -42,6 +44,6 @@ public class RandomNumberClient {
                     "External random API call failed: {}, falling back to local random generator",
                     e.getMessage());
         }
-        return java.util.concurrent.ThreadLocalRandom.current().nextInt(1, 101);
+        return current().nextInt(1, 101);
     }
 }

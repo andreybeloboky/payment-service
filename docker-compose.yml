@@ -62,7 +62,7 @@ services:
     image: ghcr.io/andreybeloboky/payment-service:latest
     container_name: payment-service
     ports:
-      - "8084:8084"
+      - "8085:8080"
     depends_on:
       payment-mongodb:
         condition: service_healthy
